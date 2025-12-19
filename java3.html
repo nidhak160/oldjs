@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      nav{
+         background-color: aqua;
+      }
+    </style>
+</head>
+<body>
+    <form id="fm" method="post">
+        <table>
+          <h1>details</h1>
+  
+  <tr>
+      <th>first name</th>
+      <td><input type="text" name="name" required pattern="[A-Z a-z]{3,25}" title="3 letter"/>
+      </td>
+  </tr>
+  <tr>
+      <th>last name</th>
+      
+       <td><input type="text" name="name" required pattern="[A-Z a-z]{1,25}" title="1 letter"/>
+      </td>
+  </tr>
+  <tr>
+      <th>username</th>
+         <td><input type="text" name="username" required pattern="[A-Z a-z][3-25]">
+          </td>
+  </tr>
+   <tr>
+      <th>post</th>
+      <td><input type="text" name="post" required pattern="[A-Z a-z]{3,25}"></td>
+   </tr>
+   <tr>
+      <th>phone number</th>
+      <td><input type="number" name="number" required pattern="[6789][0-9]{9}" title="start with 6789"/></td>
+   </tr>
+   <tr>
+       <th>address</th>
+      <td><textarea></textarea>
+   </td>
+   </tr>
+   <tr>
+      <th>gender</th>
+   <td><input type="radio" id="male" name="gender">
+      <label for="">male</label>
+      <input type="radio" id="female" name="gender">
+      <label for="">female</label>
+      </td>
+   </tr>
+   <th>pincode</th>
+     <td><input type="text" name="number" required pattern="[0-9]{6}">
+     </td>
+    <tr>
+      <th>languge</th>
+          <td><input type="checkbox">
+          <label for="">malayalam</label>
+          <input type="checkbox">
+          <label for="">engilsh</label>
+          <input type="checkbox">
+          <label for="">tamil</label>
+          <input type="checkbox">
+          <label for="">kannada</label></td>
+   </tr>
+   <tr>
+      <th>nationality</th>
+      <td><input type="text" name="nationality" required pattern="[A-Z a-z]"></td>
+   </tr>
+  <tr>
+  <td><input type="submit" value="submitt"></td>
+  </tr>
+   </table>
+   </form>
+</body>
+</html>
